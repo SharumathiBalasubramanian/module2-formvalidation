@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign In</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<!-- Sign In Page -->
+<div class="register-container">
+    <h2>Welcome Back</h2>
+
+    <form id="signinForm" novalidate>
+
+        <span class="validation-error"id="loginError"style="margin-bottom: 1rem; text-align: center; font-size: 14px;"></span>
+
+        <!-- Email -->
+        <div class="input-group">
+            <label for="email">Email</label>
+            <input type="email"id="email"required placeholder="example@mail.com">
+        </div>
+
+        <!-- Password -->
+        <div class="input-group">
+            <label for="password">Password</label>
+
+            <div class="password-box">
+                <input type="password" id="password" placeholder="Enter your password" required>
+
+                <button class="password-toggle" type="button"> Show</button>
+            </div>
+        </div>
+
+        <!-- Sign In Button -->
+        <button type="submit" class="signup-btn">
+            Sign In
+        </button>
+
+        <p class="signin-link">
+            Don't have an account?
+            <a href="index.html">Sign Up here</a>
+        </p>
+
+    </form>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Account</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<!-- Registration Page -->
+<div class="register-container">
+    <h2>Create an Account</h2>
+
+    <form id="signupForm" novalidate>
+        <div class="register-grid">
+
+            <!-- Full Name -->
+            <div class="input-group full-row">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" required placeholder="Your Full Name">
+                <span class="validation-error" id="nameError">
+                    Name is required (min 3 chars).
+                </span>
+            </div>
+
+            <!-- Email -->
+            <div class="input-group full-row">
+                <label for="email">Email</label>
+                <input type="email" id="email" required placeholder="example@mail.com">
+                <span class="validation-error" id="emailError">
+                    Enter a valid email address.
+                </span>
+            </div>
+
+            <!-- Phone -->
+            <div class="input-group">
+                <label for="phone">Phone Number</label>
+                <input type="text" id="phone" required placeholder="9876543210">
+                <span class="validation-error" id="phoneError">
+                    Must be exactly 10 digits.
+                </span>
+            </div>
+
+            <!-- City -->
+            <div class="input-group">
+                <label for="city">Location / City</label>
+                <input type="text" id="city" required placeholder="chennai">
+                <span class="validation-error" id="cityError">
+                    City must be contain only alphabets.
+                </span>
+            </div>
+
+            <!-- Password -->
+            <div class="input-group full-row">
+                <label for="password">Password</label>
+                <div class="password-box">
+                    <input type="password" id="password" required placeholder="Min 8 chars, 1 letter, 1 number">
+                    <button class="password-toggle" type="button">Show</button>
+                </div>
+                <span class="validation-error" id="passwordError">
+                    Min 8 chars, at least 1 letter and 1 number.
+                </span>
+            </div>
+
+            <!-- Confirm Password -->
+            <div class="input-group full-row">
+                <label for="confirmPassword">Confirm Password</label>
+                <div class="password-box">
+                    <input type="password" id="confirmPassword" required placeholder="Confirm your password">
+                    <button class="password-toggle" type="button">Show</button>
+                </div>
+                <span class="validation-error" id="confirmPasswordError">
+                    Passwords do not match.
+                </span>
+            </div>
+
+        </div>
+
+        <!-- Sign Up Button -->
+        <button type="submit" class="signup-btn">
+            Sign Up
+        </button>
+
+        <p class="signin-link">
+            Already have an account?
+            <a href="signIn.html">Sign In here</a>
+        </p>
+
+    </form>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

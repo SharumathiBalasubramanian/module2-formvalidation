@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tourist Page</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <!-- Successful Login Page -->
+    <div class="register-container" style="text-align: center;">
+        <h2>Welcome to the Tourist Portal</h2>
+
+        <p style="margin-top: 10px;">
+            You have successfully signed in and Explore your travel dashboard
+        </p>
+
+        <button
+            type="button"
+            class="signup-btn"
+            onclick="logout()"
+            style="margin-top: 2rem; background-color: #ef4444;"
+        >
+            Log Out
+        </button>
+    </div>
+
+    <script>
+        function logout() {
+
+            // Optional: Remove current login session
+            localStorage.removeItem("currentUser");
+
+            alert("Logged out successfully!");
+
+            window.location.href = "/signIn.html";
+        }
+    </script>
+
+</body>
+</html>

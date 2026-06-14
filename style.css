@@ -1,0 +1,162 @@
+/* Universal Elements */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: #f3f4f6;
+  color: #1f2937;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 1rem;
+}
+
+/* Form Container */
+.register-container {
+  background: #ffffff;
+  padding: 2.5rem 2rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 500px;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  font-size: 1.8rem;
+}
+
+/* Form Layout */
+.input-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1.2rem;
+  position: relative;
+}
+
+label {
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+
+input {
+  padding: 0.75rem;
+  border: 2px solid #d1d5db;
+  border-radius: 5px;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.3s ease;
+  width: 100%;
+}
+
+input:focus {
+  border-color: #fa7436;
+}
+
+/* Validation States */
+input.success {
+  border-color: #22c55e;
+}
+
+input.error {
+  border-color: #ef4444;
+}
+
+.validation-error {
+  color: #ef4444;
+  font-size: 0.8rem;
+  margin-top: 0.3rem;
+  display: none;
+}
+
+/* Password Toggle */
+.password-box {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.password-box input {
+  padding-right: 3.5rem;
+}
+
+.password-toggle {
+  position: absolute;
+  right: 10px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 0.9rem;
+  color: #6b7280;
+  font-weight: 600;
+}
+
+/* Button */
+.signup-btn {
+  width: 100%;
+  padding: 0.8rem;
+  background-color:blue;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 1rem;
+ 
+}
+
+.signup-btn:hover {
+  background-color: green;
+}
+
+/* Links */
+.signin-link {
+  text-align: center;
+  margin-top: 1.5rem;
+  font-size: 0.9rem;
+}
+
+.signin-link a {
+  color: blue;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Mobile = Default */
+
+/* Tablet */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .register-container {
+    padding: 3rem;
+    max-width: 550px;
+  }
+}
+
+/* Desktop */
+@media (min-width: 1025px) {
+  .register-container {
+    max-width: 600px;
+  }
+
+  .register-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+  }
+
+  .register-grid .input-group {
+    margin-bottom: 0;
+  }
+
+  .full-row {
+    grid-column: 1 / -1;
+  }
+}
